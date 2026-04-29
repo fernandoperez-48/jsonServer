@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de Peticiones HTTP con JSON Server</title>
+    <meta author="Nahuel Rodriguez" content="Ejemplo de peticiones HTTP a una API utilizando JSON Server">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <h1>Ejemplo de Peticiones HTTP a una API (JSON Server)</h1>
+
+    <section>
+        <h2>GET - Obtener recursos</h2>
+        <button id="getBtn">Obtener todos los recursos</button>
+        <div id="getResponse" class="response"></div>
+    </section>
+
+    <section>
+        <h2>POST - Crear recurso</h2>
+        <label for="postData">Datos (JSON):</label>
+        <textarea id="postData">{ "nombre": "Ejemplo", "valor": 123 }</textarea>
+        <button id="postBtn">Crear recurso</button>
+        <div id="postResponse" class="response"></div>
+    </section>
+
+    <section>
+        <h2>PUT - Reemplazar recurso</h2>
+        <label for="putId">ID del recurso:</label>
+        <input type="number" id="putId" min="1" />
+        <label for="putData">Datos (JSON):</label>
+        <textarea id="putData">{ "nombre": "Actualizado", "valor": 456 }</textarea>
+        <button id="putBtn">Reemplazar recurso</button>
+        <div id="putResponse" class="response"></div>
+    </section>
+
+    <section>
+        <h2>PATCH - Modificar recurso</h2>
+        <label for="patchId">ID del recurso:</label>
+        <input type="number" id="patchId" min="1" />
+        <label for="patchData">Datos (JSON):</label>
+        <textarea id="patchData">{ "valor": 789 }</textarea>
+        <button id="patchBtn">Modificar recurso</button>
+        <div id="patchResponse" class="response"></div>
+    </section>
+
+    <section>
+        <h2>DELETE - Eliminar recurso</h2>
+        <label for="deleteId">ID del recurso:</label>
+        <input type="number" id="deleteId" min="1" />
+        <button id="deleteBtn">Eliminar recurso</button>
+        <div id="deleteResponse" class="response"></div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./js/index.js"></script>
+
+</body>
+</html>
